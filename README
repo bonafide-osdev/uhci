@@ -1,0 +1,3 @@
+uhci: the driver for UHCI, which is what the USB 1 ports of Intel's (and VIA's) older chipsets have. Their USB 2 ports
+use it too, for anything that's slow, such as keyboards.
+Most of what isn't about the controller itself is in libusbhost.
